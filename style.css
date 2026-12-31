@@ -61,7 +61,7 @@ pre{padding:16px;color:#c5d0e8;font:11px/1.8 monospace;white-space:pre-wrap}.cod
 .education-note{display:inline-block;margin-top:9px;color:#7cdeb1;font-size:11px}.education-date{margin-left:auto;color:var(--muted);font-size:12px;white-space:nowrap}
 .contact-section{padding:95px 0;text-align:center;background:radial-gradient(ellipse at 50% 100%,#332c66 0%,#11172d 48%,#090e1c 80%)}
 .contact-inner h2{font-size:clamp(36px,5vw,54px);margin:14px 0}.contact-inner>p:not(.eyebrow){max-width:550px;margin:12px auto;color:var(--muted);font-size:14px}
-.contact-buttons{justify-content:center}.contact-details{font-size:11px!important;margin-top:25px!important}
+.contact-buttons{justify-content:center}.contact-details{font-size:12px!important;margin-top:25px!important;display:grid;gap:8px}.contact-details p{margin:0!important}.contact-details a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .footer{border-top:1px solid var(--line);padding:22px 0}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:15px}
 .footer p,.footer-inner>a:last-child{font-size:11px;color:#8995ad}
 @media(max-width:900px){.hero{grid-template-columns:1fr;gap:25px}.hero-visual{min-height:420px}.skills-grid{grid-template-columns:repeat(2,1fr)}.projects-grid{grid-template-columns:repeat(2,1fr)}}
